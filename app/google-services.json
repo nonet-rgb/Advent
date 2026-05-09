@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "949244096373",
+    "project_id": "my-awesome-project-4532",
+    "storage_bucket": "my-awesome-project-4532.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949244096373:android:570bac5dd9b2cda4096d3c",
+        "android_client_info": {
+          "package_name": "com.ivin.advent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9KzW_4JpsGJx66sf-0Y0lUEuWANAyhaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
